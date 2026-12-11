@@ -15,6 +15,13 @@
   h2 .num { color:#8f887a; font-size:13px; letter-spacing:.1em; margin-right:6px; }
   .credit { color:#8f887a; font-size:12px; letter-spacing:.1em; margin:-14px 0 24px; }
   .lyric { white-space:pre-wrap; font-size:15px; margin:0; }
+  html { scroll-behavior:smooth; }
+  .nav { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:32px 0 8px; }
+  .nav a { color:#f2ead8; text-decoration:none; font-size:13px; letter-spacing:.08em; border:1px solid rgba(232,190,120,.45); padding:9px 16px; border-radius:999px; }
+  .nav a .n { color:#e8be78; margin-right:7px; font-size:11px; }
+  .nav a:active { background:rgba(232,190,120,.18); }
+  section { scroll-margin-top:24px; }
+  .top { display:block; text-align:right; color:#8f887a; font-size:11px; letter-spacing:.2em; text-decoration:none; margin-top:28px; }
   .note { text-align:center; color:#8f887a; font-size:12px; margin-top:96px; letter-spacing:.15em; }
 </style>
 </head>
@@ -22,7 +29,18 @@
 <div class="wrap">
   <h1>Finale</h1>
   <p class="sub">LYRICS</p>
-  <section>
+  <nav class="nav" id="top">
+    <a href="#t1"><span class="n">01</span>羽化</a>
+    <a href="#t2"><span class="n">02</span>ドッペルダンサー</a>
+    <a href="#t3"><span class="n">03</span>ブルーライラック(Remix)</a>
+    <a href="#t4"><span class="n">04</span>ブラフマーズ</a>
+    <a href="#t5"><span class="n">05</span>Lontano(VOCALOIDver)</a>
+    <a href="#t6"><span class="n">06</span>フェルマータ</a>
+    <a href="#t7"><span class="n">07</span>Veil</a>
+    <a href="#t8"><span class="n">08</span>Face.</a>
+    <a href="#t9"><span class="n">09</span>Finale</a>
+  </nav>
+  <section id="t1">
   <h2><span class="num">01.</span> 羽化</h2>
   <p class="lyric">目覚めて現る 数節のエレジー
 いつか消えてしまうのだろう 罅の中で
@@ -54,8 +72,9 @@
 イドに届くまで ショーに喝采を
 黒く澄んだ名を抱いて
 動けない託された殻を捨てて</p>
+    <a class="top" href="#top">▲ 一覧へ</a>
   </section>
-  <section>
+  <section id="t2">
   <h2><span class="num">02.</span> ドッペルダンサー</h2>
   <p class="lyric">彩を描いた夢を見たい 目もくれずらったった
 病んだように歪んでいた 僕だけの観覧ショー
@@ -93,8 +112,9 @@
 ファンタジーの平行線まで 深く深く手を伸ばして
 飛んで行った前頭葉には かけがえない “自”が残った
 遠ざかった貴方の解 それでも良い、翼があるから</p>
+    <a class="top" href="#top">▲ 一覧へ</a>
   </section>
-  <section>
+  <section id="t3">
   <h2><span class="num">03.</span> ブルーライラック(Remix)</h2>
   <p class="credit">Guitar：しぐれ</p>
   <p class="lyric">失った青いライラック そのかけらを
@@ -143,8 +163,9 @@
 並べ色を付けるの？
 戻れないそれは今も変わらない、手放したく無いここを
 やっと照らせた心</p>
+    <a class="top" href="#top">▲ 一覧へ</a>
   </section>
-  <section>
+  <section id="t4">
   <h2><span class="num">04.</span> ブラフマーズ</h2>
   <p class="credit">Lyric：本野兎</p>
   <p class="lyric">逃げ込んで、転げた先で出会ったストーリー
@@ -188,8 +209,9 @@
 梵天世界、壊し方を 探すために
 そよ風が吹く部屋の中 煌めく君の瞳には
 ただ、世界を映した。</p>
+    <a class="top" href="#top">▲ 一覧へ</a>
   </section>
-  <section>
+  <section id="t5">
   <h2><span class="num">05.</span> Lontano(VOCALOIDver)</h2>
   <p class="lyric">その感覚は星の様で 近づいても届き得ない
 遠退いても 離れ得ない 深く沈んでいようとも
@@ -221,8 +243,9 @@
 叫べた先に何があるのか
 いつかとって描いた 脳を照らす微電流よ
 海の底へ</p>
+    <a class="top" href="#top">▲ 一覧へ</a>
   </section>
-  <section>
+  <section id="t6">
   <h2><span class="num">06.</span> フェルマータ</h2>
   <p class="lyric">三寒×温を感じ取る背後 着飾って酸化する永劫
 心情感を消し去る実行 飲み込んで吐き出す信号
@@ -254,8 +277,9 @@
 後悔までもが 燃え尽きた
 君の元へ逝く 心を求めて
 形を</p>
+    <a class="top" href="#top">▲ 一覧へ</a>
   </section>
-  <section>
+  <section id="t7">
   <h2><span class="num">07.</span> Veil</h2>
   <p class="lyric">Bled For Love エラーだけが旋回
 Bled For Love 鼓動さえも全て
@@ -297,8 +321,9 @@ Bled For Love 視界までも狭隘
 止んだ雨から 夢を見た
 ここに居るよ 叶う時すら
 願うから</p>
+    <a class="top" href="#top">▲ 一覧へ</a>
   </section>
-  <section>
+  <section id="t8">
   <h2><span class="num">08.</span> Face.</h2>
   <p class="lyric">散々な 遊覧線上
 聞いてくれ 再演声を
@@ -347,8 +372,9 @@ Right side あなたはだあれ？
 完成した再演声と
 退廃した体裁さえも
 握りしめて生きてこうぜ</p>
+    <a class="top" href="#top">▲ 一覧へ</a>
   </section>
-  <section>
+  <section id="t9">
   <h2><span class="num">09.</span> Finale</h2>
   <p class="lyric">つまんねえ通りを宙に描いて 理想論ばっかを消化して行く
 機嫌取りさえもう嫌になっている「俯いたって何もなんないよ(笑)」
@@ -387,6 +413,7 @@ Right side あなたはだあれ？
 もう腐った貴方に花束を 一輪一輪届く時まで
 腐った私に祝福を 甘く脆く
 感じてた日々よ</p>
+    <a class="top" href="#top">▲ 一覧へ</a>
   </section>
   <p class="note">UKA — 1st Album "Finale"</p>
 </div>
